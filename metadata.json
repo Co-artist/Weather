@@ -1,0 +1,7 @@
+{
+  "name": "Weather",
+  "description": "极具视觉冲击力的 AI 气象系统，集成了深度粒子系统、神经见解模型及多维大气可视化。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
